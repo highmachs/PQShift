@@ -1,0 +1,25 @@
+[package]
+name = "pqs-codec-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2024"
+
+[workspace]
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+pqs-codec = { path = ".." }
+alloy = "2.8.0"
+
+[[bin]]
+name = "fuzz_auth_blob"
+path = "fuzz_targets/fuzz_auth_blob.rs"
+doc = false
+
+[[bin]]
+name = "fuzz_frame_plan"
+path = "fuzz_targets/fuzz_frame_plan.rs"
+doc = false

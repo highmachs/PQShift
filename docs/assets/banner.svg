@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0b132b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee">
+        <animate attributeName="stop-color" values="#22d3ee;#38bdf8;#818cf8;#22d3ee" dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#a855f7">
+        <animate attributeName="stop-color" values="#a855f7;#22d3ee;#38bdf8;#a855f7" dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <linearGradient id="scan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="220" rx="14" fill="url(#bg)"/>
+  <rect x="2" y="2" width="896" height="216" rx="12" fill="none" stroke="url(#accent)" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- Subtle lattice grid -->
+  <g stroke="#1e293b" stroke-width="1" opacity="0.55">
+    <line x1="0" y1="55" x2="900" y2="55"/>
+    <line x1="0" y1="110" x2="900" y2="110"/>
+    <line x1="0" y1="165" x2="900" y2="165"/>
+    <line x1="180" y1="0" x2="180" y2="220"/>
+    <line x1="360" y1="0" x2="360" y2="220"/>
+    <line x1="540" y1="0" x2="540" y2="220"/>
+    <line x1="720" y1="0" x2="720" y2="220"/>
+  </g>
+
+  <!-- Animated scanline -->
+  <rect x="-220" y="2" width="220" height="2.5" fill="url(#scan)">
+    <animate attributeName="x" values="-220;900" dur="4s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Status pulse dot -->
+  <circle cx="54" cy="52" r="5" fill="#22d3ee">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="70" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#94a3b8" letter-spacing="2">
+    POST-QUANTUM CRYPTOGRAPHY // ETHEREUM MIGRATION ENGINE
+  </text>
+
+  <!-- Main Title -->
+  <text x="52" y="114" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="52" font-weight="800" fill="#f8fafc" letter-spacing="2">
+    PQ<tspan fill="url(#accent)">SHIFT</tspan>
+  </text>
+
+  <!-- Subtitle -->
+  <text x="54" y="150" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" fill="#cbd5e1">
+    Native C++23 / CUDA cuPQC · Safe Rust FFI · Lean-Verified On-Chain ML-DSA · EIP-8037 Migration Simulator
+  </text>
+
+  <!-- Telemetry Pills -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+    <rect x="54" y="172" width="160" height="26" rx="6" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.6"/>
+    <text x="134" y="189" text-anchor="middle" fill="#38bdf8">ML-DSA · SLH-DSA</text>
+
+    <rect x="226" y="172" width="160" height="26" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.6"/>
+    <text x="306" y="189" text-anchor="middle" fill="#7dd3fc">cuPQC 4.85x GPU</text>
+
+    <rect x="398" y="172" width="188" height="26" rx="6" fill="#0f172a" stroke="#818cf8" stroke-opacity="0.6"/>
+    <text x="492" y="189" text-anchor="middle" fill="#a5b4fc">EIP-8037 &lt;0.28% Fit</text>
+
+    <rect x="598" y="172" width="196" height="26" rx="6" fill="#0f172a" stroke="#a855f7" stroke-opacity="0.6"/>
+    <text x="696" y="189" text-anchor="middle" fill="#d8b4fe">10^6 Authority Graph</text>
+  </g>
+</svg>

@@ -1,0 +1,32 @@
+# Dev-WSL2 E2E benchmark profile matching Section 7 & Section 12 statistical gates
+warmup_secs = 0
+steady_secs = 0
+repetitions = 5
+min_fast_samples = 10000
+min_slow_samples = 50
+max_cv_percent = 5.0
+msg_sizes = [32, 256, 1024, 16384]
+batch_sizes = [1, 16, 256, 4096, 65536]
+corpus_fast_keys = 512
+corpus_slh_keys = 8
+seed = 20261210
+thread_profiles = ["1", "physical", "all"]
+backends = ["oqs", "ossl", "secp"]
+slh_single_msg_only = true
+batch_first_msg_only = true
+suites = [
+  "ecdsa_k1",
+  "ed25519",
+  "ecdsa_p256",
+  "mldsa44",
+  "mldsa65",
+  "mldsa87",
+  "slh_sha2_128s",
+  "slh_sha2_128f",
+  "slh_sha2_192s",
+  "slh_sha2_192f",
+  "slh_sha2_256s",
+  "slh_sha2_256f",
+  "slh_shake_128s",
+  "slh_shake_128f"
+]

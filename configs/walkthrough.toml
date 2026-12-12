@@ -1,0 +1,24 @@
+# Under-3.5-minute full live benchmark profile
+warmup_secs = 0
+steady_secs = 0
+repetitions = 5
+min_fast_samples = 1000
+min_slow_samples = 5
+max_cv_percent = 5.0
+msg_sizes = [32]
+batch_sizes = [1, 16]
+corpus_fast_keys = 32
+corpus_slh_keys = 2
+seed = 20261210
+thread_profiles = ["1", "all"]
+backends = ["oqs", "ossl", "secp"]
+slh_single_msg_only = true
+batch_first_msg_only = true
+suites = [
+  "ecdsa_k1",
+  "ed25519",
+  "mldsa44",
+  "mldsa65",
+  "mldsa87",
+  "slh_sha2_128f"
+]

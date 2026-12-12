@@ -1,0 +1,32 @@
+[package]
+name = "pqs-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "pqs"
+path = "src/main.rs"
+
+[features]
+default = []
+gpu = ["pqs-crypto/gpu", "pqs-bench/gpu"]
+
+[dependencies]
+pqs-types = { path = "../pqs-types" }
+pqs-crypto = { path = "../pqs-crypto" }
+pqs-codec = { path = "../pqs-codec" }
+pqs-bench = { path = "../pqs-bench" }
+pqs-evm = { path = "../pqs-evm" }
+pqs-gas = { path = "../pqs-gas" }
+pqs-sim = { path = "../pqs-sim" }
+pqs-report = { path = "../pqs-report" }
+alloy.workspace = true
+anyhow.workspace = true
+clap.workspace = true
+hex.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+tokio.workspace = true

@@ -1,0 +1,47 @@
+{
+  "rust": {
+    "channel": "1.100.1",
+    "edition": "2024"
+  },
+  "native": {
+    "liboqs": {
+      "version": "0.16.0",
+      "repo": "https://github.com/open-quantum-safe/liboqs.git",
+      "cmake_flags": "-DOQS_ALGS_ENABLED=STD -DOQS_USE_OPENSSL=OFF -DCMAKE_BUILD_TYPE=Release -DOQS_DIST_BUILD=ON"
+    },
+    "openssl_primary": {
+      "version": "3.5.10",
+      "repo": "https://github.com/openssl/openssl.git",
+      "tag": "openssl-3.5.10"
+    },
+    "openssl_secondary": {
+      "version": "4.1.1",
+      "repo": "https://github.com/openssl/openssl.git",
+      "tag": "openssl-4.1.1"
+    },
+    "libsecp256k1": {
+      "version": "0.8.0",
+      "commit": "6e2c8bc4ecdc6e71dbe7a368f360d8d453ce435d"
+    },
+    "google_benchmark": {
+      "version": "1.9.5"
+    },
+    "cuda_toolkit": "13.5.1",
+    "cupqc": "0.6.1"
+  },
+  "evm": {
+    "foundry": "1.10.1",
+    "foundry_commit": "7c15a1dd0ca75f2b4d6d7961ac55aacbe5cf6378",
+    "solc": "0.8.39+commit.ce47f2c8",
+    "forge_std_commit": "0f3a88a9538104c733032f353a1b29d91efc727d",
+    "account_abstraction_commit": "b36a1ed52ae00da6f8a4c8d50181e2877e4fa410",
+    "ml_dsa_fv": {
+      "commit": "2483b01eba979610fc845ce617af61fb5df93401",
+      "sha256": {
+        "MlDsaOpt/44/opt.hex": "8f90565e079a3bee64c50847ac3a3ad4854c8046b9fdac0fd088fa4c1f8d301e",
+        "MlDsaOpt/65/opt.hex": "6298f2959da03632fd5b750578e02b72c1a4ebab2d4fe902684fa1eacea0804f",
+        "MlDsaOpt/87/opt.hex": "da031d6c038f34feafcfa49eda3d2467e47731236757e42b296d8270c3cbc4cd"
+      }
+    }
+  }
+}

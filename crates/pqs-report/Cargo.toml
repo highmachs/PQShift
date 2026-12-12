@@ -1,0 +1,21 @@
+[package]
+name = "pqs-report"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[dependencies]
+pqs-types = { path = "../pqs-types" }
+pqs-bench = { path = "../pqs-bench" }
+pqs-evm = { path = "../pqs-evm" }
+pqs-gas = { path = "../pqs-gas" }
+pqs-sim = { path = "../pqs-sim" }
+arrow.workspace = true
+parquet.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+hex.workspace = true
+sysinfo.workspace = true
+thiserror.workspace = true

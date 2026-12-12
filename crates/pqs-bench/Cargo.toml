@@ -1,0 +1,34 @@
+[package]
+name = "pqs-bench"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[features]
+default = []
+gpu = ["pqs-crypto/gpu"]
+
+[dependencies]
+pqs-types = { path = "../pqs-types" }
+pqs-ffi = { path = "../pqs-ffi" }
+pqs-crypto = { path = "../pqs-crypto" }
+pqs-codec = { path = "../pqs-codec" }
+alloy.workspace = true
+hdrhistogram.workspace = true
+hex.workspace = true
+rand.workspace = true
+rand_chacha.workspace = true
+rayon.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+toml.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+criterion.workspace = true
+
+[[bench]]
+name = "crypto_ops"
+harness = false

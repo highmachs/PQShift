@@ -1,0 +1,15 @@
+[package]
+name = "pqs-crypto"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[features]
+default = []
+gpu = ["pqs-ffi/gpu"]
+
+[dependencies]
+pqs-types = { path = "../pqs-types" }
+pqs-ffi = { path = "../pqs-ffi" }
+zeroize.workspace = true

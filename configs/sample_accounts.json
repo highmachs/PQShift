@@ -1,0 +1,36 @@
+[
+  {
+    "account_id": "treasury_pq_7702",
+    "value_usd": 2500000.0,
+    "pk_exposed_on_chain": true,
+    "migration_gas": 2600000,
+    "nodes": [
+      { "id": "assets", "kind": "asset_control", "crypto": "none", "active": false },
+      { "id": "pq_owner", "kind": "owner", "crypto": "post_quantum", "active": true },
+      { "id": "eip7702_root", "kind": "eip7702_root", "crypto": "classical", "active": true }
+    ],
+    "edges": [
+      { "from": "pq_owner", "to": "assets" },
+      { "from": "eip7702_root", "to": "assets" }
+    ]
+  },
+  {
+    "account_id": "vault_hybrid_pq_guardian",
+    "value_usd": 5000000.0,
+    "pk_exposed_on_chain": false,
+    "migration_gas": 3700000,
+    "nodes": [
+      { "id": "assets", "kind": "asset_control", "crypto": "none", "active": false },
+      { "id": "ecdsa_owner", "kind": "owner", "crypto": "classical", "active": true },
+      { "id": "pq_owner", "kind": "owner", "crypto": "post_quantum", "active": true },
+      { "id": "hybrid_and", "kind": "and_gate", "crypto": "none", "active": false },
+      { "id": "pq_guardian", "kind": "guardian", "crypto": "post_quantum", "active": true }
+    ],
+    "edges": [
+      { "from": "ecdsa_owner", "to": "hybrid_and" },
+      { "from": "pq_owner", "to": "hybrid_and" },
+      { "from": "hybrid_and", "to": "assets" },
+      { "from": "pq_guardian", "to": "assets" }
+    ]
+  }
+]

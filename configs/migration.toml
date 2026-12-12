@@ -1,0 +1,15 @@
+# Migration simulation configuration (Section 11)
+start_year = 2027
+start_month = 1
+end_year = 2035
+end_month = 12
+populations = [10000, 100000, 1000000]
+arrival_years = [2030, 2033, 2037, 0] # 0 = never
+seeds_per_cell = 100
+block_capacity_shares = [0.05, 0.10, 0.25]
+block_gas_limits = [60000000, 200000000]
+gas_price_gwei = 10.0
+eth_price_usd = 3500.0
+data_lifetime_years = 2.0
+chunk_size = 50000
+base_seed = 42000

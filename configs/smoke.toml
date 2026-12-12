@@ -1,0 +1,23 @@
+warmup_secs = 1
+steady_secs = 2
+repetitions = 3
+min_fast_samples = 1000
+min_slow_samples = 20
+max_cv_percent = 10.0
+msg_sizes = [32, 256]
+batch_sizes = [1, 16, 256]
+corpus_fast_keys = 64
+corpus_slh_keys = 8
+seed = 20261210
+thread_profiles = ["1", "all"]
+backends = ["oqs", "ossl", "secp"]
+suites = [
+  "ecdsa_k1",
+  "ed25519",
+  "ecdsa_p256",
+  "mldsa44",
+  "mldsa65",
+  "mldsa87",
+  "slh_sha2_128s",
+  "slh_sha2_128f"
+]

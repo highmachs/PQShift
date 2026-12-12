@@ -1,0 +1,14 @@
+/target/
+**/target/
+*.profraw
+*.profdata
+.env
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+contracts/lcov.info
+datasets/
+reports/
+crates/pqs-codec/fuzz/artifacts/
+*.coredump
+core.*
